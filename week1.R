@@ -20,3 +20,4 @@ df = data.frame(
 
 # 3. Save data frame to CSV
 df |> write.csv("participants.csv", row.names = FALSE)
+
