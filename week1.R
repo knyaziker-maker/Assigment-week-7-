@@ -1,6 +1,5 @@
 # R course for beginners
 # Week 1 - Revised assignment
-# Student ID: 324172089
 
 #### CREATE DATAFRAME ####
 
